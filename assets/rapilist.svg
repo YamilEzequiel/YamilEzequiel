@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220">
+<rect width="860" height="220" rx="8" fill="#FFC21A"/>
+<path fill="#1433D6" d="M196 34h52v52a26 26 0 0 1-52 0z"/><path fill="#fff" d="M248 34h52v52a26 26 0 0 1-52 0z"/><path fill="#1433D6" d="M300 34h52v52a26 26 0 0 1-52 0z"/><path fill="#fff" d="M352 34h52v52a26 26 0 0 1-52 0z"/><path fill="#1433D6" d="M404 34h52v52a26 26 0 0 1-52 0z"/><path fill="#fff" d="M456 34h52v52a26 26 0 0 1-52 0z"/><path fill="#1433D6" d="M508 34h52v52a26 26 0 0 1-52 0z"/><path fill="#fff" d="M560 34h52v52a26 26 0 0 1-52 0z"/><path fill="#1433D6" d="M612 34h52v52a26 26 0 0 1-52 0z"/>
+<path fill="#0A1A7A" d="M210 118h440v102h-440z"/>
+<path fill="#DCE5FF" d="M230 134h250v64h-250z"/><path fill="#FFC21A" d="M520 134h84v86h-84z"/><circle cx="590" cy="180" r="5" fill="#0A1A7A"/>
+<path fill="#1433D6" d="M254 198v-34l14-8h20l14 8v34z"/><circle cx="355" cy="177" r="21" fill="#FFC21A"/><path fill="#5478FF" d="M406 198v-46h40v46z"/>
+</svg>

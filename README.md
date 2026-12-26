@@ -1,77 +1,62 @@
-<div align="center">
+<p><img src="./assets/hero.svg" width="100%" alt="Yamil Lazzari. Primero la arquitectura, después el código." /></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00f5ff&height=220&section=header&text=Yamil%20Lazzari&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-Native%20Full%20Stack%20Engineer&descAlignY=58&descSize=18" alt="header" />
+Soy ingeniero full stack, de Argentina. Hago software para cosas que pasan fuera de la pantalla: comercios que venden, paquetes que se envían, etiquetas RFID que se leen. Lidero **Zafirus Tech**, una software factory con foco en salud digital, y mantengo librerías open source en TypeScript.
 
-<a href="https://github.com/YamilEzequiel">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=760&lines=%3E+ai-augmented+engineering+protocol+active;%3E+human+directs+%C2%B7+ai+executes;%3E+building+at+the+speed+of+thought_" alt="typing" />
-</a>
+[LinkedIn](https://www.linkedin.com/in/yamil-lazzari/) &nbsp; [rapilist.com](https://www.rapilist.com/) &nbsp; [npm](https://www.npmjs.com/~yamillazzari) &nbsp; [yamillazzari@gmail.com](mailto:yamillazzari@gmail.com)
 
-<br/>
+## Lo que construyo
 
-<img src="https://komarev.com/ghpvc/?username=yamilezequiel&label=NEURAL+PINGS&color=00f5ff&style=for-the-badge&labelColor=0d1117" alt="profile views" />
-<img src="https://img.shields.io/badge/status-shipping-success?style=for-the-badge&labelColor=0d1117" alt="status" />
-<img src="https://img.shields.io/badge/location-Argentina-00f5ff?style=for-the-badge&labelColor=0d1117" alt="location" />
+<table>
+  <tr>
+    <td colspan="2">
+      <a href="https://www.rapilist.com/"><img src="./assets/rapilist.svg" width="100%" alt="" /></a>
+      <h3><a href="https://www.rapilist.com/">rapilist</a></h3>
+      <p>Ventas, stock, clientes y caja en un solo panel, para el local, WhatsApp y la tienda online. Más de 12.000 negocios crearon su cuenta, en más de 20 países.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YamilEzequiel/jitre"><img src="./assets/jitre.svg" width="100%" alt="" /></a>
+      <h3><a href="https://github.com/YamilEzequiel/jitre">jitre</a></h3>
+      <p>Gestión de proyectos en tu propio servidor. Trae extensión de VS Code y servidor MCP, para que Claude o Cursor trabajen sobre tus tareas. La demo se levanta con un comando de Docker.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YamilEzequiel/correo-argentino"><img src="./assets/correo-argentino.svg" width="100%" alt="" /></a>
+      <h3><a href="https://github.com/YamilEzequiel/correo-argentino">correo-argentino</a></h3>
+      <p>La API MiCorreo de Correo Argentino, con tipos. Cotiza envíos, lista sucursales y crea órdenes.</p>
+      <p><code>npm i ylazzari-correoargentino</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YamilEzequiel/ylazzari-countrystatecity"><img src="./assets/countrystatecity.svg" width="100%" alt="" /></a>
+      <h3><a href="https://github.com/YamilEzequiel/ylazzari-countrystatecity">countrystatecity</a></h3>
+      <p>Países, provincias y ciudades para formularios. 21 países, carga diferida y cero dependencias.</p>
+      <p><code>npm i ylazzari-countrystatecity</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/YamilEzequiel/plugins-rfid-ionic"><img src="./assets/rfid.svg" width="100%" alt="" /></a>
+      <h3><a href="https://github.com/YamilEzequiel/plugins-rfid-ionic">capacitor-plugin-rfid</a></h3>
+      <p>Lectura de etiquetas RFID UHF desde apps Ionic, en equipos Chainway C72.</p>
+      <p><code>npm i capacitor-plugin-rfid</code></p>
+    </td>
+  </tr>
+</table>
 
-</div>
+## Cómo trabajo
 
----
+> No escribo código sin entender el porqué. La IA potencia al que sabe, no reemplaza al que no.
 
-```ts
-const yamil = {
-  role:        "Full Stack Engineer",
-  philosophy:  "Concepts > Code · Architecture > Hype",
-  stack:       ["TypeScript", "React", "Node", "Go"],
-  ai_toolkit:  ["Claude", "Copilot", "Cursor", "v0", "ChatGPT"],
-  focus:       ["Clean Architecture", "DX", "Shipping fast"],
-} as const;
-```
+- **La arquitectura va primero.** Clean, Hexagonal y Screaming Architecture.
+- **La IA ejecuta, yo dirijo.** Siempre hay una persona que decide.
+- **Los fundamentos antes que los frameworks.** Patrones de diseño que siguen sirviendo cuando cambia la moda.
+- **Rápido por dominio, no por copiar y pegar.**
 
----
+## Con qué
 
-## ⚡ AI-Native Toolkit
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Copilot" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/v0-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="v0" />
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-</div>
-
-## 🧠 Operating System
-
-> _"No escribo código sin entender el porqué. La IA potencia al que sabe — no reemplaza al que no."_
-
-- 🏛️ **Arquitectura primero** — Clean / Hexagonal / Screaming Architecture
-- 🤝 **Human-in-the-loop** — la IA ejecuta, yo dirijo. Siempre.
-- 📐 **Fundamentos sólidos** — patrones de diseño antes que frameworks
-- 🚀 **Velocidad sin shortcuts** — rapidez por dominio, no por copy-paste
-
-## 📊 Neural Output
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=YamilEzequiel&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=00f5ff" alt="stats" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=YamilEzequiel&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff" alt="languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YamilEzequiel&theme=tokyonight&hide_border=true&background=0d1117&ring=00f5ff&fire=00f5ff&currStreakLabel=00f5ff" alt="streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YamilEzequiel&bg_color=0d1117&color=00f5ff&line=00f5ff&point=ffffff&hide_border=true&area=true" alt="activity graph" />
-</div>
-
-## 🛰️ Establish Connection
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YamilEzequiel)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yamil-lazzari/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yamillazzari@gmail.com)
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:1a1b27,100:0d1117&height=120&section=footer" alt="footer" />
-</div>
+<table>
+  <tr><td><b>Lenguajes</b></td><td>TypeScript, Go</td></tr>
+  <tr><td><b>Frontend y mobile</b></td><td>Angular, React, Ionic</td></tr>
+  <tr><td><b>Backend</b></td><td>Node, NestJS, PostgreSQL, Redis, Docker</td></tr>
+  <tr><td><b>IA</b></td><td>Claude, Copilot, Cursor, v0, ChatGPT</td></tr>
+</table>
