@@ -1,6 +1,6 @@
 <p><img src="./assets/hero.svg" width="100%" alt="Yamil Lazzari. Primero la arquitectura, después el código." /></p>
 
-Soy ingeniero full stack, de Argentina. Hago software para cosas que pasan fuera de la pantalla: comercios que venden, paquetes que se envían, etiquetas RFID que se leen. Lidero **Zafirus Tech**, una software factory con foco en salud digital, y mantengo librerías open source en TypeScript.
+Desarrollo soluciones de software desde Argentina. Lidero **Zafirus Tech**, una software factory con foco en salud digital, y mantengo librerías open source en TypeScript.
 
 [LinkedIn](https://www.linkedin.com/in/yamil-lazzari/) &nbsp; [rapilist.com](https://www.rapilist.com/) &nbsp; [npm](https://www.npmjs.com/~yamillazzari) &nbsp; [yamillazzari@gmail.com](mailto:yamillazzari@gmail.com)
 
